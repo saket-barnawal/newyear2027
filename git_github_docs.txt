@@ -40,6 +40,8 @@ git clone repository_address(link)
 git push origin main
 git pull origin main
 
+git checkout commitid
+
 
 
 
